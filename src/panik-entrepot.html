@@ -1,0 +1,127 @@
+{% include '_partials/_header.html' %}
+
+<section class="hero-project">
+    <div class="hero__content">
+        <div class="wrapper">
+            <span onclick="transitionToPage('index.html#projets')" class="retour">
+                <svg class="icon icon--lg">
+                    <use href="#icon-chevron-left"></use>
+                </svg>
+                Retour aux projets
+            </span>
+
+            <div class="hero__details">
+                <h1>Panik! à l'entrepôt</h1>
+                <p>TouchDesigner et bande led</p>
+                <div class="btns">
+                    <a href="https://github.com/ElliotSchmit/refonte-boxotel" class="btn" target="_blank">Voir sur GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero__media">
+        <img src="assets/images/panik-hero.jpg" alt="" />
+    </div>
+</section>
+
+<section class="section processus">
+    <div class="wrapper">
+        <h2>Processus</h2>
+
+        <div class="specifications">
+            <div class="specification">
+                <h3>Contexte</h3>
+                <p>
+                    Ce projet a été conçu dans le contexte du cours de média interactif. Nous avions comme objectif créer un jeu en 1D, sur une bande LED. Nous
+                    avons décidé de créer un jeu multijoueur où un des joueur chasse l'autre.
+                </p>
+            </div>
+
+            <div class="specification">
+                <h3>Rôles et crédits</h3>
+                <p>
+                    Ce projet a été créé en équipe avec Alyx Loyer. J'ai réalisé les contrôles du personnage jaune ainsi que la logique de l'apparition des
+                    objets et leur collecte. La musique provient de Pixabay.
+                </p>
+                <p>Aucune intelligence artificielle n’a été utilisée pour ce projet.</p>
+            </div>
+
+            <div class="specification">
+                <h3>Logiciels et languages</h3>
+                <div class="logicials">
+                    <img src="assets/images/touchdesigner.png" alt="TouchDesigner" />
+                    <img src="assets/images/python.png" alt="Python" />
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section steps" data-component="Scroller" data-pin-items="true">
+    <div class="wrapper">
+        <div class="step js-step">
+            <div class="step__content pinned">
+                <p class="step__number">1.</p>
+                <h3>Idéation du projet</h3>
+                <p>
+                    La première étape de ce projet a été de trouver une idée de concept de jeu. Après beaucoup de réflexion, nous avons opté pour un jeu à deux
+                    joueur. Une fois le fonctionnement trouvé, nous avons trouvé le nom Panik! à l'entrepôt.
+                </p>
+            </div>
+            <div class="step__content pinned">
+                <p class="step__number">2.</p>
+                <h3>Création du personnage</h3>
+                <p>Ensuite, il a fallut commencer à réaliser le jeu. J'ai créé le personnage jaune ainsi que ses contrôles.</p>
+            </div>
+            <div class="step__content pinned">
+                <p class="step__number">3.</p>
+                <h3>Ajout de la collecte d'objets</h3>
+                <p>Une fois le personnage créé, j'ai créé la logique derrière l'apparition d'objets à collecter et leur collecte.</p>
+            </div>
+            <div class="step__content pinned">
+                <p class="step__number">4.</p>
+                <h3>Création d'une manette</h3>
+                <p>
+                    J'ai créé la manette à l'aide d'une impression 3D pour le couvercle et du carton et de la peinture pour la boîte, tout en calculant la
+                    taille nécessaire pour l'insertion de boutons. Nous avons ensuite branché le tout et notre jeu était prêt.
+                </p>
+            </div>
+            <div class="step__content pinned">
+                <p class="step__number">5.</p>
+                <h3>Présentation en classe</h3>
+                <p>Une fois le projet complété, il a été présenté en classe et mis à disposition des autres élèves afin qu'ils y jouent.</p>
+            </div>
+            <div class="step__media js-imgs">
+                <img class="js-img" src="assets/images/panik-step-1.jpg" alt="" data-component="Modale" />
+                <img class="js-img" src="assets/images/panik-step-2.jpg" alt="" data-component="Modale" />
+                <img class="js-img" src="assets/images/panik-step-3.jpg" alt="" data-component="Modale" />
+                <img class="js-img" src="assets/images/panik-step-4.jpg" alt="" data-component="Modale" />
+                <img class="js-img" src="assets/images/panik-step-5.jpg" alt="" data-component="Modale" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section medias-sup">
+    <div class="wrapper">
+        <h2>Médias supplémentaires</h2>
+    </div>
+    <div class="medias">
+        <img src="assets/images/panik-son.jpg" alt="" data-component="Modale" />
+        <img src="assets/images/panik-code.jpg" alt="" data-component="Modale" />
+        <img src="assets/images/panik-joueur.jpg" alt="" data-component="Modale" />
+        <img src="assets/images/panik-select.jpg" alt="" data-component="Modale" />
+    </div>
+</section>
+
+<section class="section apprentissages">
+    <div class="wrapper">
+        <h2>Mes apprentissages</h2>
+        <p>
+            Ce projet m’a permis d'en apprendre beaucoup plus sur la programmation dans TouchDesigner et de pouvoir interagir avec de vrais éléments comme des
+            boutons et des lumières.
+        </p>
+    </div>
+</section>
+
+{% include '_partials/_footer.html' %}

@@ -112,6 +112,14 @@
         transform: rotate(6deg);
     }
 
+    &:nth-child(6) {
+        transform: rotate(-1.7deg) translateY(-60px);
+    }
+
+    &:nth-child(6) .timbre {
+        transform: rotate(-2deg);
+    }
+
     &:hover {
         scale: 1.05;
         rotate: (0);
