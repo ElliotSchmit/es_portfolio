@@ -32,7 +32,40 @@ export default class Gallery {
   desktop() {
     if (this.element.classList.contains('js-gallery')) {
       const gallery = this.element.querySelector('.js-inverted');
+
+      /* gsap.from(gallery, {
+        y: '-100%',
+        scrollTrigger: {
+          trigger: this.element,
+          start: 'top bottom',
+          end: 'bottom bottom',
+          scrub: 1,
+          markers: true,
+        },
+      });
+      gsap.to(gallery, {
+        y: '200%',
+      }); */
+
       const tl = gsap.timeline({
+        defaults: {
+          ease: 'none',
+        },
+        scrollTrigger: {
+          trigger: this.element,
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: 1,
+          markers: true,
+        },
+      });
+
+      tl.to(gallery, {
+        translateY: '0%',
+      }).to(gallery, {
+        translateY: '125%',
+      });
+      /* const tl = gsap.timeline({
         defaults: {
           ease: 'none',
         },
@@ -50,12 +83,12 @@ export default class Gallery {
         translateY: '0%',
       }).to(gallery, {
         translateY: this.translate,
-      });
+      }); */
     }
   }
 
   mobile() {
-    if (this.element.classList.contains('js-gallery-mobile')) {
+    /* if (this.element.classList.contains('js-gallery-mobile')) {
       const panels = this.element.querySelectorAll('.js-oeuvres');
       const nbPanels = panels.length - 1;
       const buffer = 200;
@@ -92,7 +125,7 @@ export default class Gallery {
           scrub: 1,
           normalizeScroll: true,
         },
-      }); */
-    }
+      }); 
+    } */
   }
 }
