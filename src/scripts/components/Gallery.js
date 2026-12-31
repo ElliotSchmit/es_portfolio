@@ -11,17 +11,8 @@ export default class Gallery {
   }
 
   init() {
-    const observes = new IntersectionObserver(this.watch.bind(this), {
-      rootMargin: '0px 0px 0px 0px',
-    });
-    observes.observe(this.element);
-  }
-
-  watch(entries) {
-    if (entries[0].isIntersecting) {
-      this.desktop();
-      this.mobile();
-    }
+    this.mobile();
+    this.desktop();
   }
 
   desktop() {
@@ -37,7 +28,6 @@ export default class Gallery {
           start: 'top bottom',
           end: 'bottom top',
           scrub: 1,
-          markers: true,
         },
       });
 
@@ -50,33 +40,12 @@ export default class Gallery {
   }
 
   mobile() {
-    /* if (this.element.classList.contains('js-gallery-mobile')) {
+    if (this.element.classList.contains('js-gallery-mobile')) {
       const panels = this.element.querySelectorAll('.js-oeuvres');
       const nbPanels = panels.length - 1;
       const buffer = 200;
 
-      const tl = gsap.timeline({
-        defaults: {
-          ease: 'none',
-          delay: 'none',
-        },
-        scrollTrigger: {
-          trigger: this.element,
-          start: 'top top',
-          end: () => '+=' + (this.element.offsetWidth + buffer),
-          pin: true,
-          scrub: 1,
-          normalizeScroll: true,
-        },
-      });
-
-      tl.to(panels, {
-        translateX: '0%',
-      }).to(panels, {
-        translateX: `${-100 * nbPanels}%`,
-      });
-
-      /* gsap.to(panels, {
+      gsap.to(panels, {
         xPercent: -100 * nbPanels,
         ease: 'none',
         scrollTrigger: {
@@ -87,7 +56,7 @@ export default class Gallery {
           scrub: 1,
           normalizeScroll: true,
         },
-      }); 
-    } */
+      });
+    }
   }
 }

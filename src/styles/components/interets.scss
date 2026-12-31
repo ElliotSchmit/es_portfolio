@@ -50,13 +50,16 @@
 
 .oeuvres-grid-mobile {
     display: none;
+    overflow: hidden;
+    height: 100vh;
 
     @media (width < $breakpoint-sm) {
-        display: block;
+        display: flex;
 
         .oeuvre,
         .oeuvre img {
-            aspect-ratio: 1/1;
+            width: 50vw;
+            height: 50vh;
         }
     }
 }
