@@ -46,7 +46,7 @@ export default class Gallery {
       const buffer = 200;
 
       gsap.to(panels, {
-        xPercent: -100 * nbPanels,
+        xPercent: -90 * nbPanels,
         ease: 'none',
         scrollTrigger: {
           trigger: this.element,

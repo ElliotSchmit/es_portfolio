@@ -1,9 +1,5 @@
 import * as THREE from 'three';
-import gsap from 'gsap';
-import * as dat from 'lil-gui';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-//import { TextureLoader } from 'three';
-//import { MeshBasicMaterial } from 'three';
 
 export default class Experience {
   constructor(element) {
@@ -15,7 +11,6 @@ export default class Experience {
 
     this.gltfLoader = new GLTFLoader();
     this.scene = new THREE.Scene();
-    this.clock = new THREE.Clock();
 
     this.init();
   }
@@ -27,20 +22,12 @@ export default class Experience {
     observes.observe(this.element);
 
     window.addEventListener('resize', this.resize.bind(this));
-    const observer = new IntersectionObserver(this.observe.bind(this), {
-      rootMargin: '-45% 0px',
-    });
+
     this.createCamera();
     this.createLights();
     this.createObjects();
     this.createRenderer();
     this.animate();
-
-    const experiences = document.querySelectorAll('.js-experience');
-    for (let i = 0; i < experiences.length; i++) {
-      const element = experiences[i];
-      observer.observe(element);
-    }
   }
 
   watch(entries) {
@@ -155,19 +142,8 @@ export default class Experience {
   }
 
   animate() {
-    const elapsedTime = this.clock.getElapsedTime();
     this.renderer.render(this.scene, this.camera);
 
     window.requestAnimationFrame(this.animate.bind(this));
-  }
-
-  observe(entries) {
-    for (let i = 0; i < entries.length; i++) {
-      const entry = entries[i];
-      const target = entry.target;
-
-      if (entry.isIntersecting && this.model) {
-      }
-    }
   }
 }

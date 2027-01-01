@@ -18,7 +18,7 @@ export default class YouTube {
     if (this.videoId) {
       YouTube.loadScript();
     } else {
-      console.error('No');
+      console.error('La vidéo ne semble pas fonctionner');
     }
   }
 
@@ -145,10 +145,8 @@ export default class YouTube {
     if ('noControls' in this.element.dataset) {
       this.options.controls = 0;
     }
-    console.log(this.options.controls);
 
     if ('modale' in this.element.dataset) {
-      console.log('modale');
       this.options.modale = true;
       this.button = this.element.querySelector('.js-button');
       this.videoContainer = document
